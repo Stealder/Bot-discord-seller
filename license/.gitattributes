@@ -1,0 +1,4 @@
+devices.json -text
+devices.sig binary
+*.pem text eol=lf
+*.md text eol=lf
